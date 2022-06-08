@@ -1,12 +1,14 @@
-eth_getBlockByHash
-eth_getBlockByNumber
-eth_call
-eth_getBalance
-eth_getCode
-eth_getTransactionReceipt
+## axon rpc used for axon_explorer
 
-trace_block only supported for parity
+- eth_getBlockByHash
+- eth_getBlockByNumber
+- eth_call
+- eth_getBalance
+- eth_getCode
+- eth_getTransactionReceipt
 
-eth_getTransactionByHash
-eth_getTransactionByBlockHashAndIndex
-eth_getTransactionByBlockNumberAndIndex
+- trace_block only supported for parity
+
+- eth_getTransactionByHash
+- eth_getTransactionByBlockHashAndIndex
+- eth_getTransactionByBlockNumberAndIndex
